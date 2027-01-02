@@ -1,0 +1,13 @@
+# Ruff = linter + formatter for Python. Run:  ruff check .
+line-length = 100
+target-version = "py310"
+extend-exclude = ["frontend", "venv", "repos"]
+
+[lint]
+# E = pycodestyle errors, F = pyflakes (unused imports/variables, undefined names),
+# B = likely bugs (flake8-bugbear)
+select = ["E", "F", "B"]
+ignore = ["B008", "E501"]
+
+[lint.per-file-ignores]
+"tests/*" = ["B017"]

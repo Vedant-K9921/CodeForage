@@ -1,0 +1,24 @@
+[project]
+name = "codeforage"
+version = "2.0.0"
+description = "A small GitHub-style platform: real Git repositories, issues and pull requests (FastAPI + React)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Vedant Kamble" }]
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "jinja2",
+    "sqlalchemy",
+    "python-multipart",
+    "python-jose[cryptography]",
+    "passlib",
+    "markdown",
+]
+
+[dependency-groups]
+dev = ["pytest", "httpx", "ruff"]
+
+[tool.uv]
+package = false
